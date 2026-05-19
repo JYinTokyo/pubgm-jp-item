@@ -4,3 +4,4 @@ __pycache__/
 item_owners_cache.json
 *.log
 .DS_Store
+/index.html
