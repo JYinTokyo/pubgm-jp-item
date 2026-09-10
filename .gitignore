@@ -5,3 +5,9 @@ item_owners_cache.json
 *.log
 .DS_Store
 /index.html
+# 데이터/시크릿 절대 커밋 금지 (KP 보안 정책 — 데이터↔코드 분리)
+/dist/
+item_data*.json
+index_local_selfcontained.html
+.ingest.env
+.last_sync_mtime
